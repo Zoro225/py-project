@@ -8,7 +8,7 @@
     
     COPY . /app
     
-    RUN pip install --no-cache-dir -r Requirements.txt
+    RUN pip install --no-cache-dir -r Requirement.txt
     
     # Expose the port the app runs on
     
